@@ -23,4 +23,4 @@ It is always good to know which data we store and how it ist organized. The foll
 
 # Database Engine
 It is possible that your job title changes during your career at one company. Therefore it is possible to have several sub entries for one company.
-This structure suits best for a document based database such as [mongoDb](https://www.mongodb.org/). mongoDB is a NoSQL databse which has no strict data definition inside. But it is good to have, so it will be done by software.
+This structure suits best for a document based database such as [mongoDb](https://www.mongodb.org/). mongoDB is a NoSQL databse which has no strict data definition inside. But it is good to have one, so it will be done by software.
